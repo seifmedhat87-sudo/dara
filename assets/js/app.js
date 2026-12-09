@@ -471,7 +471,7 @@ function visual(dev, s){
   const q = sel=> $(sel, sim.el);
   if(dev.id==='kettle'){
     const w = q('#k-water'), wt = q('#k-watertop'), el = q('#k-element'), gl = q('#k-heatglow'), st = q('#k-steam');
-    if(w){ const frac = Math.max(0.02, Math.min(1, s.m/2)); const h = 128*frac; w.setAttribute('y', 330-h); w.setAttribute('height', h); if(wt) wt.setAttribute('cy', 330-h); }
+    if(w){ const frac = Math.max(0, Math.min(1, s.m/2)); const h = 182*frac; w.setAttribute('y', 344-h); w.setAttribute('height', h); if(wt) wt.setAttribute('cy', 344-h); }
     if(el) el.style.opacity = String(0.25 + Math.min(1, Math.max(0, (s.Tel-25)/200))*0.75);
     if(gl) gl.style.opacity = String(Math.min(1, Math.max(0,(s.Tel-60)/220)));
     if(st) st.style.opacity = s.T>=99? '1' : '.22';

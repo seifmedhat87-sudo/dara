@@ -17,33 +17,38 @@ const KETTLE = {
   art:`
 <svg class="device" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مقطع في غلاية كهربائية">
  <defs>
-  <linearGradient id="ksteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a3a49"/><stop offset=".5" stop-color="#16222d"/><stop offset="1" stop-color="#0d151d"/></linearGradient>
-  <linearGradient id="kwater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9dff" stop-opacity=".55"/><stop offset="1" stop-color="#1d5aa8" stop-opacity=".75"/></linearGradient>
-  <linearGradient id="kheat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".2"/><stop offset=".5" stop-color="#ffb066"/><stop offset="1" stop-color="#ff8a3d" stop-opacity=".2"/></linearGradient>
-  <radialGradient id="kglow"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
-  <filter id="kblur"><feGaussianBlur stdDeviation="7"/></filter>
+  <linearGradient id="ksteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#33475a"/><stop offset=".45" stop-color="#1b2836"/><stop offset="1" stop-color="#0d151d"/></linearGradient>
+  <linearGradient id="kwater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6ff" stop-opacity=".65"/><stop offset="1" stop-color="#1d5aa8" stop-opacity=".9"/></linearGradient>
+  <linearGradient id="kheat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".25"/><stop offset=".5" stop-color="#ffb066"/><stop offset="1" stop-color="#ff8a3d" stop-opacity=".25"/></linearGradient>
+  <radialGradient id="kglow"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".6"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
+  <filter id="kblur"><feGaussianBlur stdDeviation="8"/></filter>
+  <clipPath id="ktank"><path d="M214 164 L410 164 L416 326 Q417 344 396 344 L232 344 Q211 344 212 326 Z"/></clipPath>
  </defs>
  <g class="cover">
-  <path d="M186 138 q-14 0 -14 16 v168 q0 26 26 26 h224 q26 0 26 -26 v-168 q0 -16 -14 -16z" fill="url(#ksteel)" stroke="#4a6a83" stroke-width="2"/>
-  <path d="M172 232 h284" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
-  <path d="M196 138 q0 -22 22 -22 h156 q22 0 22 22" fill="url(#ksteel)" stroke="#4a6a83" stroke-width="2"/>
-  <rect x="286" y="104" width="40" height="14" rx="7" fill="#1b2836" stroke="#4a6a83" stroke-width="2"/>
-  <path d="M456 168 q34 6 34 46 q0 40 -34 46" fill="none" stroke="#4a6a83" stroke-width="9" stroke-linecap="round"/>
-  <path d="M186 160 q-34 8 -34 48 q0 40 34 48" fill="none" stroke="#4a6a83" stroke-width="11" stroke-linecap="round"/>
+  <path d="M206 156 L418 156 L424 328 Q425 352 400 352 L228 352 Q203 352 204 328 Z" fill="url(#ksteel)" stroke="#5b7f9c" stroke-width="2.5"/>
+  <path d="M236 156 q0 -24 26 -24 h100 q26 0 26 24" fill="#1e2c3a" stroke="#5b7f9c" stroke-width="2.5"/>
+  <rect x="288" y="118" width="48" height="12" rx="6" fill="#2a3a49" stroke="#5b7f9c" stroke-width="2"/>
+  <path d="M418 176 q36 -6 50 -32 l12 14 q-18 36 -58 44 z" fill="url(#ksteel)" stroke="#5b7f9c" stroke-width="2.5"/>
+  <path d="M206 184 q-58 12 -58 76 q0 64 58 74" fill="none" stroke="#435f76" stroke-width="16" stroke-linecap="round"/>
+  <path d="M206 184 q-58 12 -58 76 q0 64 58 74" fill="none" stroke="#22313f" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="314" cy="368" rx="126" ry="15" fill="#111c26" stroke="#5b7f9c" stroke-width="2"/>
  </g>
  <g class="inner">
-  <path d="M190 150 q-10 0 -10 12 v154 q0 20 20 20 h216 q20 0 20 -20 v-154 q0 -12 -10 -12z" fill="#0b141c" stroke="#31536b" stroke-width="1.5"/>
-  <rect id="k-water" x="186" y="200" width="252" height="130" fill="url(#kwater)"/>
-  <ellipse id="k-watertop" cx="312" cy="200" rx="126" ry="6" fill="#7fc0ff" opacity=".55"/>
-  <ellipse id="k-heatglow" cx="312" cy="330" rx="120" ry="26" fill="url(#kglow)" filter="url(#kblur)"/>
-  <path id="k-element" d="M214 330 q14 -16 28 0 q14 16 28 0 q14 -16 28 0 q14 16 28 0 q14 -16 28 0 q14 16 28 0 q14 -16 28 0"
+  <path d="M214 164 L410 164 L416 326 Q417 344 396 344 L232 344 Q211 344 212 326 Z" fill="#0a1218" stroke="#31536b" stroke-width="1.5"/>
+  <g clip-path="url(#ktank)">
+   <rect id="k-water" x="205" y="222" width="220" height="126" fill="url(#kwater)"/>
+   <ellipse id="k-watertop" cx="312" cy="222" rx="104" ry="7" fill="#8fc9ff" opacity=".6"/>
+   <ellipse id="k-heatglow" cx="312" cy="332" rx="118" ry="26" fill="url(#kglow)" filter="url(#kblur)"/>
+  </g>
+  <path id="k-element" d="M232 330 q16 -14 32 0 q16 14 32 0 q16 -14 32 0 q16 14 32 0 q16 -14 32 0 q16 14 32 0"
         fill="none" stroke="url(#kheat)" stroke-width="9" stroke-linecap="round"/>
-  <g id="k-thermo"><circle cx="392" cy="352" r="13" fill="#101a24" stroke="#7fb2cc" stroke-width="2"/>
-   <path d="M392 343 v9" stroke="#7fb2cc" stroke-width="2"/><circle cx="392" cy="352" r="3" fill="#7fb2cc"/></g>
-  <path d="M406 150 v-10 q0 -8 8 -8 h10" fill="none" stroke="#6f9ab5" stroke-width="3"/>
-  <g id="k-steam"><rect x="404" y="118" width="22" height="16" rx="4" fill="#101a24" stroke="#7fb2cc" stroke-width="1.5"/></g>
-  <rect x="230" y="366" width="164" height="16" rx="6" fill="#101a24" stroke="#5c829c" stroke-width="1.5"/>
-  <circle cx="254" cy="374" r="4" fill="#d8e6f2"/><circle cx="290" cy="374" r="4" fill="#d8e6f2"/><circle cx="370" cy="374" r="4" fill="#d8e6f2"/>
+  <g id="k-thermo"><circle cx="384" cy="330" r="12" fill="#101a24" stroke="#7fb2cc" stroke-width="2"/>
+   <path d="M384 322 v8" stroke="#7fb2cc" stroke-width="2"/><circle cx="384" cy="330" r="3" fill="#7fb2cc"/></g>
+  <path d="M356 164 v-16 q0 -8 8 -8 h-152 q-10 0 -10 10 v18" fill="none" stroke="#6f9ab5" stroke-width="4" stroke-linejoin="round"/>
+  <g id="k-steam"><rect x="356" y="140" width="26" height="14" rx="4" fill="#101a24" stroke="#7fb2cc" stroke-width="1.5"/></g>
+  <g id="k-switch"><rect x="182" y="176" width="30" height="20" rx="5" fill="#101a24" stroke="#ffc247" stroke-width="2"/><path d="M188 186 h18" stroke="#ffc247" stroke-width="2.5" stroke-linecap="round"/></g>
+  <rect x="238" y="352" width="152" height="12" rx="5" fill="#101a24" stroke="#5c829c" stroke-width="1.5"/>
+  <circle cx="262" cy="358" r="3.6" fill="#d8e6f2"/><circle cx="314" cy="358" r="3.6" fill="#d8e6f2"/><circle cx="366" cy="358" r="3.6" fill="#d8e6f2"/>
  </g>
  <g class="flow">
   <path class="flowpath" d="M596 92 h-40 q-10 0 -10 10 v186 q0 16 -16 16 h-36" fill="none" stroke="#35e0f0" stroke-width="3" stroke-linecap="round" opacity=".95"/>
@@ -55,12 +60,12 @@ const KETTLE = {
   <circle cx="601" cy="112" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/>
   <circle cx="601" cy="128" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/></g>
  <g class="hot">
-  <g data-part="element"><circle cx="312" cy="330" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="312" y="334" text-anchor="middle">1</text></g>
-  <g data-part="thermo"><circle cx="392" cy="352" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="392" y="356" text-anchor="middle">2</text></g>
-  <g data-part="steam"><circle cx="415" cy="126" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="415" y="130" text-anchor="middle">3</text></g>
-  <g data-part="switch"><circle cx="300" cy="111" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="300" y="115" text-anchor="middle">4</text></g>
-  <g data-part="base"><circle cx="312" cy="374" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="312" y="378" text-anchor="middle">5</text></g>
-  <g data-part="water"><circle cx="240" cy="240" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="240" y="244" text-anchor="middle">6</text></g>
+  <g data-part="element"><circle cx="312" cy="330" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="312" y="334" text-anchor="middle">1</text></g>
+  <g data-part="thermo"><circle cx="384" cy="330" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="384" y="334" text-anchor="middle">2</text></g>
+  <g data-part="steam"><circle cx="369" cy="147" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="369" y="151" text-anchor="middle">3</text></g>
+  <g data-part="switch"><circle cx="197" cy="186" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="197" y="190" text-anchor="middle">4</text></g>
+  <g data-part="base"><circle cx="314" cy="358" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="314" y="362" text-anchor="middle">5</text></g>
+  <g data-part="water"><circle cx="250" cy="252" r="11" fill="#35e0f0" fill-opacity=".2" stroke="#35e0f0" stroke-width="2"/><text x="250" y="256" text-anchor="middle">6</text></g>
  </g>
 </svg>`,
   parts:[
