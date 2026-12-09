@@ -122,6 +122,7 @@ b,strong{font-weight:700;color:#fff}
 /* ---------- workbench ---------- */
 .wb{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:start;margin-top:16px}
 @media(max-width:900px){.wb{grid-template-columns:1fr}}
+@media(max-width:700px){#billOut,#bulbOut,#acOut{max-width:100%;overflow-x:auto}}
 .stage-wrap{position:sticky;top:64px}
 @media(max-width:900px){.stage-wrap{position:static}}
 .stage{position:relative;background:radial-gradient(120% 100% at 50% 0%,#0f1824,#080c12 70%);
@@ -303,9 +304,4 @@ footer .row{justify-content:space-between}
   .fgrid{grid-template-columns:1fr 1fr}
   .tbl{font-size:.8rem}
   .tbl th,.tbl td{padding:7px 6px}
-}
-
-@media(max-width:700px){
-  #billOut,#bulbOut,#acOut{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  #billOut .tbl,#bulbOut .tbl,#acOut .tbl{min-width:470px}
 }
