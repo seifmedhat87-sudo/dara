@@ -77,7 +77,7 @@ function renderHome(){
     <div class="stats">
       <div><b>5</b>أجهزة بمحاكاة حقيقية</div>
       <div><b>20</b>عطل تقدر تجرّبه</div>
-      <div><b>0</b>رسومات ثابتة — كل حاجة بتتحرك</div>
+      <div><b>0</b>رسومات ثابتة</div>
     </div>
    </section>
 

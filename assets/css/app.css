@@ -304,3 +304,8 @@ footer .row{justify-content:space-between}
   .tbl{font-size:.8rem}
   .tbl th,.tbl td{padding:7px 6px}
 }
+
+@media(max-width:700px){
+  #billOut,#bulbOut,#acOut{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #billOut .tbl,#bulbOut .tbl,#acOut .tbl{min-width:470px}
+}
