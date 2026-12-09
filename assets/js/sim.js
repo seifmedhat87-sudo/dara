@@ -1,3 +1,6 @@
+/* helpers مشتركة لكل نماذج الأجهزة */
+const nf = (x,d)=> (isFinite(x)? Number(x).toFixed(d===undefined?1:d) : '—');
+const clamp = (x,a,b)=> Math.max(a,Math.min(b,x));
 /* ============ دارة — نماذج فيزيائية + رسوم الأجهزة ============ */
 (function(){
 'use strict';
@@ -169,47 +172,47 @@ const AC = {
   art:`
 <svg class="device" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مقطع في مكيف سبليت">
  <defs>
-  <linearGradient id="ametal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#243444"/><stop offset="1" stop-color="#0e1720"/></linearGradient>
-  <linearGradient id="acold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f9dff"/><stop offset="1" stop-color="#8ecbff"/></linearGradient>
+  <linearGradient id="ametal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3d4f"/><stop offset="1" stop-color="#101a24"/></linearGradient>
+  <linearGradient id="acold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f9dff"/><stop offset="1" stop-color="#9ad2ff"/></linearGradient>
  </defs>
  <g class="cover">
-  <rect x="52" y="58" width="330" height="86" rx="14" fill="url(#ametal)" stroke="#43607a" stroke-width="2"/>
-  <rect x="66" y="132" width="302" height="10" rx="5" fill="#0a121a" stroke="#43607a" stroke-width="1"/>
-  <path d="M66 138 q151 18 302 0" fill="none" stroke="#5b7f9c" stroke-width="2"/>
-  <rect x="52" y="250" width="212" height="120" rx="12" fill="url(#ametal)" stroke="#43607a" stroke-width="2"/>
-  <circle cx="158" cy="310" r="42" fill="#0a121a" stroke="#43607a" stroke-width="2"/>
+  <path d="M548 36 v368" stroke="rgba(150,185,220,.16)" stroke-width="2" stroke-dasharray="8 10"/>
+  <rect x="46" y="62" width="340" height="88" rx="16" fill="url(#ametal)" stroke="#4a6a83" stroke-width="2.5"/>
+  <path d="M66 136 q150 20 300 0" fill="none" stroke="#5b7f9c" stroke-width="3" stroke-linecap="round"/>
+  <rect x="46" y="250" width="248" height="130" rx="14" fill="url(#ametal)" stroke="#4a6a83" stroke-width="2.5"/>
+  <circle cx="170" cy="316" r="48" fill="#0a121a" stroke="#4a6a83" stroke-width="2.5"/>
+  <path d="M394 92 h44 q16 0 16 16 v128 q0 16 -16 16 h-42" fill="none" stroke="#3d5a72" stroke-width="10" stroke-linecap="round"/>
  </g>
  <g class="inner">
-  <rect x="60" y="66" width="314" height="70" rx="10" fill="#0a121a" stroke="#31536b" stroke-width="1.2"/>
-  <path d="M84 92 q22 -12 44 0 q22 12 44 0 q22 -12 44 0 q22 12 44 0 q22 -12 44 0" fill="none" stroke="url(#acold)" stroke-width="6" stroke-linecap="round"/>
-  <path d="M84 112 q22 -12 44 0 q22 12 44 0 q22 -12 44 0 q22 12 44 0 q22 -12 44 0" fill="none" stroke="url(#acold)" stroke-width="6" stroke-linecap="round" opacity=".7"/>
-  <g id="a-blower" class="spin"><circle cx="300" cy="100" r="20" fill="#101a24" stroke="#7fb2cc" stroke-width="1.6"/>
-   <path d="M300 84 v32 M284 100 h32 M289 89 l22 22 M311 89 l-22 22" stroke="#7fb2cc" stroke-width="1.6"/></g>
-  <rect x="72" y="72" width="300" height="6" rx="3" fill="none" stroke="#7fb2cc" stroke-width="1" stroke-dasharray="4 4"/>
-  <rect x="60" y="258" width="196" height="104" rx="10" fill="#0a121a" stroke="#31536b" stroke-width="1.2"/>
-  <path d="M74 280 h168 M74 300 h168 M74 320 h168 M74 340 h168" stroke="#ff8a3d" stroke-width="3" opacity=".65" stroke-linecap="round"/>
-  <circle id="a-comp" cx="110" cy="300" r="26" fill="#131f2b" stroke="#ff8a3d" stroke-width="2.4"/>
-  <path d="M100 292 q10 -8 20 0 q-4 14 -10 14 q-6 0 -10 -14z" fill="#ff8a3d" opacity=".8"/>
-  <circle cx="196" cy="330" r="11" fill="#131f2b" stroke="#7fb2cc" stroke-width="2"/><path d="M196 322 v16 M188 330 h16" stroke="#7fb2cc" stroke-width="1.6"/>
-  <path d="M300 140 q0 60 -60 60 h-60" fill="none" stroke="#4f9dff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
-  <path d="M330 140 q0 84 -90 84 h-40" fill="none" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <rect x="58" y="72" width="316" height="64" rx="10" fill="#0a121a" stroke="#31536b" stroke-width="1.2"/>
+  <path d="M82 92 q22 -12 44 0 q22 12 44 0 q22 -12 44 0 q22 12 44 0 q22 -12 44 0" fill="none" stroke="url(#acold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M82 112 q22 -12 44 0 q22 12 44 0 q22 -12 44 0 q22 12 44 0 q22 -12 44 0" fill="none" stroke="url(#acold)" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <g id="a-blower" class="spin"><circle cx="336" cy="98" r="22" fill="#101a24" stroke="#7fb2cc" stroke-width="1.8"/>
+   <path d="M336 80 v36 M318 98 h36 M324 86 l24 24 M348 86 l-24 24" stroke="#7fb2cc" stroke-width="1.6"/></g>
+  <g class="flowpath" stroke="#7fb2cc" stroke-width="2" fill="none" opacity=".5"><path d="M120 154 q-6 20 -20 30"/><path d="M200 154 q-6 22 -22 34"/><path d="M280 154 q-6 20 -20 30"/></g>
+  <rect x="58" y="258" width="224" height="114" rx="10" fill="#0a121a" stroke="#31536b" stroke-width="1.2"/>
+  <path d="M74 284 h192 M74 304 h192 M74 324 h192 M74 344 h192" stroke="#ff8a3d" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+  <circle id="a-comp" cx="108" cy="302" r="26" fill="#131f2b" stroke="#ff8a3d" stroke-width="2.6"/>
+  <path d="M99 294 q9 -9 18 0 q-4 15 -9 15 q-5 0 -9 -15z" fill="#ff8a3d" opacity=".85"/>
+  <circle cx="196" cy="334" r="12" fill="#131f2b" stroke="#7fb2cc" stroke-width="2"/><path d="M196 325 v18 M187 334 h18" stroke="#7fb2cc" stroke-width="1.6"/>
+  <path d="M446 100 q0 58 -68 60" fill="none" stroke="#4f9dff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M462 116 q0 74 -84 76" fill="none" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round" opacity=".85"/>
  </g>
  <g class="flow">
-  <path class="flowpath" d="M600 96 h-40 q-12 0 -12 12 v170 q0 14 -14 14 h-58" fill="none" stroke="#35e0f0" stroke-width="3" stroke-linecap="round"/>
-  <path class="flowpath" d="M600 136 h-26 q-10 0 -10 10 v150 q0 12 -12 12 h-46" fill="none" stroke="#4f9dff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-  <path d="M600 96 v40" stroke="#8fe9f5" stroke-width="3" opacity=".5"/>
+  <path class="flowpath" d="M596 96 h-44 q-12 0 -12 12 v150 q0 14 -14 14 h-60" fill="none" stroke="#35e0f0" stroke-width="3" stroke-linecap="round"/>
+  <path class="flowpath" d="M596 136 h-28 q-10 0 -10 10 v134 q0 12 -12 12 h-48" fill="none" stroke="#4f9dff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
  </g>
- <g class="cover"><rect x="590" y="80" width="30" height="72" rx="8" fill="#101a24" stroke="#5c829c" stroke-width="2"/>
-  <circle cx="605" cy="100" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/>
-  <circle cx="605" cy="116" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/>
-  <circle cx="605" cy="132" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/></g>
+ <g class="cover"><rect x="588" y="78" width="30" height="72" rx="8" fill="#101a24" stroke="#5c829c" stroke-width="2"/>
+  <circle cx="603" cy="98" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/>
+  <circle cx="603" cy="114" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/>
+  <circle cx="603" cy="130" r="3.4" fill="#0a1017" stroke="#7fb2cc" stroke-width="1.4"/></g>
  <g class="hot">
   <g data-part="evap"><circle cx="150" cy="92" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="150" y="96" text-anchor="middle">1</text></g>
-  <g data-part="blower"><circle cx="300" cy="100" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="300" y="104" text-anchor="middle">2</text></g>
-  <g data-part="comp"><circle cx="110" cy="300" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="110" y="304" text-anchor="middle">3</text></g>
-  <g data-part="cond"><circle cx="210" cy="272" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="210" y="276" text-anchor="middle">4</text></g>
-  <g data-part="valve"><circle cx="196" cy="330" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="196" y="334" text-anchor="middle">5</text></g>
-  <g data-part="filter"><circle cx="250" cy="75" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="250" y="79" text-anchor="middle">6</text></g>
+  <g data-part="blower"><circle cx="336" cy="98" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="336" y="102" text-anchor="middle">2</text></g>
+  <g data-part="comp"><circle cx="108" cy="302" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="108" y="306" text-anchor="middle">3</text></g>
+  <g data-part="cond"><circle cx="230" cy="276" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="230" y="280" text-anchor="middle">4</text></g>
+  <g data-part="valve"><circle cx="196" cy="334" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="196" y="338" text-anchor="middle">5</text></g>
+  <g data-part="filter"><circle cx="250" cy="78" r="11" fill="#35e0f0" fill-opacity=".18" stroke="#35e0f0" stroke-width="2"/><text x="250" y="82" text-anchor="middle">6</text></g>
  </g>
 </svg>`,
   parts:[
