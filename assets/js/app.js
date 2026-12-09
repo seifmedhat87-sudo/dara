@@ -605,7 +605,7 @@ function updateBill(){
         <tr><td colspan="3" style="font-weight:700">مقابل خدمة العملاء</td><td class="n">${nf(bill.fee,0)}</td></tr>
         <tr><td colspan="3" style="font-weight:700;color:var(--volt)">الإجمالي</td><td class="n hi">${nf(bill.total,0)}</td></tr>
         </tbody></table>`}
-    <p class="mute" style="font-size:.74rem;margin:.7em 0 0">التعريفة: ${T.asOf} — الشريحة الأولى 68 قرش، والتالية 87، 1.06، 1.74، 2.18، 2.35، ثم 2.89 جنيه. <a href="#/sources">المصادر</a></p>
+    <p class="mute" style="font-size:.74rem;margin:.7em 0 0">التعريفة المطبقة: فاتورة أغسطس 2026، استهلاك يوليو 2026. الشريحة الأولى 68 قرش، والتانية 87 قرش، والتالتة 1.06 جنيه، والرابعة 1.74، والخامسة 2.18، والسادسة 2.35، والسابعة 2.89 جنيه. <a href="#/sources">المصادر</a></p>
    </div>
 
    <div class="card">
